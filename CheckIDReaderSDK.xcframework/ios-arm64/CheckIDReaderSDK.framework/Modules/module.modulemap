@@ -1,0 +1,11 @@
+framework module CheckIDReaderSDK {
+  umbrella header "CheckIDReaderSDK.h"
+  export *
+
+  module * { export * }
+}
+
+module CheckIDReaderSDK.Swift {
+  header "CheckIDReaderSDK-Swift.h"
+  requires objc
+}
